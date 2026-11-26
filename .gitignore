@@ -1,0 +1,14 @@
+# build output (releases are published as zips on GitHub)
+bin/
+dist/
+obj/
+
+# diagnostic logs
+*.log
+isolate-results.txt
+
+# editor / OS clutter
+.vs/
+*.user
+Thumbs.db
+Desktop.ini
